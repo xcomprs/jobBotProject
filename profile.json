@@ -1,0 +1,117 @@
+{
+  "candidate_name": "Your name",
+  "location": "Vancouver, British Columbia, Canada",
+  "summary": "Enterprise Integration Specialist, Solution Architect and Senior Developer with 21+ years of experience designing, developing and deploying microservices, scalable REST APIs and enterprise backend services using Java/J2EE, Spring Boot, MuleSoft and WebMethods. 14+ years in ETL/ELT pipelines and workflow orchestration. MuleSoft Certified Developer with API-led connectivity, OpenAPI, integration patterns, cloud-native and hybrid systems.",
+  "target_roles": [
+    "MuleSoft Developer",
+    "Senior MuleSoft Developer",
+    "MuleSoft Integration Architect",
+    "Integration Solution Architect",
+    "Enterprise Integration Specialist",
+    "Senior Integration Developer",
+    "API Architect",
+    "Senior Java Integration Developer",
+    "Java Microservices Developer",
+    "Integration Technical Lead"
+  ],
+  "skills": [
+    "MuleSoft",
+    "MuleSoft 4",
+    "Anypoint Platform",
+    "CloudHub",
+    "API-led connectivity",
+    "OpenAPI",
+    "RAML",
+    "DataWeave",
+    "Java",
+    "Java 8",
+    "Java 17",
+    "J2EE",
+    "Spring Boot",
+    "Microservices",
+    "REST API",
+    "SOAP",
+    "WebMethods",
+    "Informatica IICS",
+    "ETL",
+    "ELT",
+    "Workday",
+    "Salesforce",
+    "IBM FileNet",
+    "AWS",
+    "Amazon S3",
+    "Amazon EKS",
+    "Amazon RDS",
+    "Docker",
+    "Kubernetes",
+    "OAuth 2.0",
+    "JWT",
+    "CI/CD",
+    "Bitbucket",
+    "Bamboo",
+    "Maven",
+    "SQL",
+    "Oracle",
+    "XML",
+    "XSLT",
+    "WSDL",
+    "XSD",
+    "EDI",
+    "ActiveMQ",
+    "RabbitMQ",
+    "API Gateway",
+    "Enterprise Architecture",
+    "Solution Architecture",
+    "Technical Leadership",
+    "SDLC",
+    "Agile",
+    "BPMN",
+    "TOGAF"
+  ],
+  "experience": [
+    {
+      "employer": "The University of British Columbia",
+      "title": "Senior Lead Developer",
+      "period": "12/2021-present",
+      "highlights": "Leads MuleSoft 4.x integrations across Workday, legacy systems and Salesforce; API-led architecture, OpenAPI, OAuth 2.0, JWT, CI/CD, Java/Spring Boot."
+    },
+    {
+      "employer": "Fujitsu Consulting Canada",
+      "title": "Senior FileNet Developer",
+      "period": "05/2021-12/2021",
+      "highlights": "IBM FileNet, Java/J2EE, enterprise content management and middleware integration."
+    },
+    {
+      "employer": "Save-On-Foods / Jim Pattison Food Group",
+      "title": "Senior Programmer Analyst II / Integration Developer",
+      "period": "05/2019-05/2021",
+      "highlights": "WebMethods, Informatica IICS, Workday, API Gateway, AWS S3 and enterprise integration."
+    },
+    {
+      "employer": "QHR Technologies / Loblaw Group",
+      "title": "Senior Software Developer / Integration Developer",
+      "period": "09/2018-05/2019",
+      "highlights": "Java Spring Boot service layer and REST/SOAP integration across healthcare applications."
+    }
+  ],
+  "education": [
+    "MBA in Project Management, FGV (2011-2013)",
+    "Bachelor's Degree in Computer Information Systems, ULBRA (2001-2006)"
+  ],
+  "certifications": [
+    "MuleSoft Developer Level 1",
+    "IBM FileNet P8 Content Manager & Process Designer",
+    "Java 6 Programmer"
+  ],
+  "preferences": {
+    "work_arrangement": "Remote > Hybrid > Onsite",
+    "work_authorization": "Not specified; do not infer",
+    "locations": [
+      "Vancouver metro area, British Columbia, Canada",
+      "Calgary, Alberta, Canada",
+      "Edmonton, Alberta, Canada",
+      "Waterloo, Ontario, Canada",
+      "Kitchener, Ontario, Canada"
+    ]
+  }
+}
